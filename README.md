@@ -46,8 +46,8 @@ _"Passionate about creating responsive and user-friendly web applications."_
     <img src="https://img.shields.io/badge/Email-nitikorn19160@gmail.com-b47b42?style=for-the-badge&logo=gmail&logoColor=ffffff&labelColor=2f2a24" />
   </a>
   <br>
-  <a href="https://github.com/Ballbon">
-    <img src="https://img.shields.io/badge/GitHub-Ballon-0b1220?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=2f2a24" />
+  <a href="https://github.com/jupiterse12-coder/Nitiorn-Jaichantib">
+    <img src="https://img.shields.io/badge/GitHub-jupiterse12-0b1220?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=2f2a24" />
   </a>
   <br>
 
