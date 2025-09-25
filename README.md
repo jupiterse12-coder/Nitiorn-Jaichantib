@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/Ballbon/Teerapat-Ngamkana/blob/main/getstudentimage.jpg?raw=true" width="180" style="border-radius:50%;" />
+  <img src="https://raw.githubusercontent.com/jupiterse12-coder/Nitiorn-Jaichantib/refs/heads/main/Nick.jpg" width="180" style="border-radius:50%;" />
 </p>
 
 
@@ -39,17 +39,6 @@ _"Passionate about creating responsive and user-friendly web applications."_
 
 ---
 
-## 📊 Stats & Activity
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ZpeedX&show_icons=true&theme=rose_pine&hide_border=true&include_all_commits=true&count_private=true&v=2" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZpeedX&layout=compact&theme=rose_pine&hide_border=true&v=2" />
-
-<img height="170" src="https://streak-stats.demolab.com?user=ZpeedX&theme=rose_pine&hide_border=true&v=2" />
-
-</div>
----
 
 ## 🌐 Connect With Me
 <p align="center">
